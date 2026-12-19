@@ -16,7 +16,7 @@
     "Alexey Petushkov"
   ],
   "devDependencies": {
-    "rimraf": "^2.6.2",
+    "rimraf": "^6.1.5",
     "typescript": "^3.4.3"
   }
 }
